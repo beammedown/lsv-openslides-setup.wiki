@@ -17,7 +17,7 @@ Normalerweise, wenn man eine Webseite aufruft, tippt man in seinen Browser (Chro
 
 > <span style="color:pink">https://</span>
 
-Dieser Teil stellt das Protokoll für den Browser fest. Es gibt auch die Variation http:// Wenn du diese Version siehsts, solltest du auf keinen Fall persönliche Informationen eingeben! Diese Verbindung ist nicht sicher. Für weitere Informationen kannst du dir den [Wikipedia Artikel über HTTP](https://de.wikipedia.org/wiki/Hypertext_Transfer_Protocol/) durchlesen.
+Dieser Teil stellt das Protokoll für den Browser fest. Es gibt auch die Variation http:// Wenn du diese Version siehsts, solltest du auf keinen Fall persönliche Informationen eingeben! Diese Verbindung ist nicht sicher. Für weitere Informationen kannst du dir den [Wikipedia Artikel über HTTP](https://de.wikipedia.org/wiki/Hypertext_Transfer_Protocol) durchlesen.
 
 > <span style="color:orange">.de</span>
 

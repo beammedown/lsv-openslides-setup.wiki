@@ -13,17 +13,17 @@ Als erstes muss eine Subdomain angelegt werden.
 
 Was ist eine Subdomain?
 
-Normalerweise, wenn man eine Webseite aufruft, tippt man in seinen Browser (Chrome, Firefox, Edge, etc.) bspw. <span style="color:pink">https://</span><span style="color:yellow">lsv-hessen</span><span style="color:orange">.de</span> ein. Nehmen wir das mal auseinander:
+Normalerweise, wenn man eine Webseite aufruft, tippt man in seinen Browser (Chrome, Firefox, Edge, etc.) bspw. <span style="color:pink">https://</span><span style="color:yellow">example</span><span style="color:orange">.de</span> ein. Nehmen wir das mal auseinander:
 
-> <span style="color:pink">https://</span>.
+> <span style="color:pink">https://</span>
 
 Dieser Teil stellt das Protokoll für den Browser fest. Es gibt auch die Variation http:// Wenn du diese Version siehsts, solltest du auf keinen Fall persönliche Informationen eingeben! Diese Verbindung ist nicht sicher. Für weitere Informationen kannst du dir den [Wikipedia Artikel über HTTP](https://de.wikipedia.org/wiki/Hypertext_Transfer_Protocol/) durchlesen.
 
-> <span style="color:orange">.de</span>.
+> <span style="color:orange">.de</span>
 
 Das ist eine Top Level Domain (oft auch kurz als TLD). Diese TLD ist der Teil hinter dem letzten Punkt. Das ist eine Art Zuordnung, wo deine Anfrage hingesteuert werden soll. Die TLD ".de" ist eine Abkürzung für "Deutchland". Das heißt deine Anfrage wird an die deutsche Top Level Domain (Denic) administration weitergeleitet, die alle IP-Adressen allen Webseiten kennt, die mit ".de" enden.
 
-> <span style="color:yellow">lsv-hessen</span>.
+> <span style="color:yellow">example</span>
 
 Das ist die Fully Qualified Domain Name (FQDN). Auf Deutsch heißt das einfach, dass das der Vollständig qualifizierter Webseitenname ist. Das zeigt also letzendlich auf deinen Server, der im Hintergrund deine Webseite anzeigt, wenn du die Webseite aufrufst aufrufst.
 
@@ -34,7 +34,7 @@ Eine Subdomain ist, wenn du vor deiner Domain und nach dem Protokoll einen weite
 BEISPIELE:
 
 > <https://subdomain.vollständigedomain.TLD> \
-> <https://mail.lsv-hessen.de> \
+> <https://mail.beispiel.de> \
 > <https://subdomain.beispiel.de>
 
 Für die detailierte Anleitung für deine Umgebung wähle bitte deinen Host aus:

@@ -1,1 +1,89 @@
-Willkomen im Deutschen Teil des Wikis!
+# Willkomen im Deutschen Teil des Wikis
+
+## Inhaltsverzeichnis
+
+- [Vor der Installation](#vorher)
+- [Vorbereitung auf dem Server](#vorbereitung-auf-dem-server)
+
+Aufschreiben wie zu installieren ist, und was man vorher machen sollte. Dazu eine Anleitung für die unterschiedlichen Hoster + ein Script zum anzeigen der externen IPV4 u. ggf. IPV6 für A und AAA-Record
+
+### Vorher
+
+Als erstes muss eine Subdomain angelegt werden.
+
+Was ist eine Subdomain?
+Normalerweise, wenn man eine Webseite aufruft, tippt man in seinen Browser (Chrome, Firefox, Edge, etc.) bspw. <https://lsv-hessen.de> ein. Nehmen wir das mal auseinander:
+
+> https://
+
+Dieser Teil stellt das Protokoll für den Browser fest. Es gibt auch die Variation http:// Wenn du diese Version siehsts, solltest du auf keinen Fall persönliche Informationen eingeben! Diese Verbindung ist nicht sicher. Für weitere Informationen kannst du dir den [Wikipedia Artikel über HTTP](https://de.wikipedia.org/wiki/Hypertext_Transfer_Protocol/) durchlesen.
+
+>.de
+
+Das ist eine Top Level Domain (oft auch kurz als TLD). Diese TLD ist der Teil hinter dem letzten Punkt. Das ist eine Art Zuordnung, wo deine Anfrage hingesteuert werden soll. Die TLD ".de" ist eine Abkürzung für "Deutchland". Das heißt deine Anfrage wird an die deutsche Top Level Domain (Denic) administration weitergeleitet, die alle IP-Adressen allen Webseiten kennt, die mit ".de" enden.
+
+> lsv-hessen
+
+Das ist die Fully Qualified Domain Name (FQDN). Auf Deutsch heißt das einfach, dass das der Vollständig qualifizierter Webseitenname ist. Das zeigt also letzendlich auf deinen Server, der im Hintergrund deine Webseite anzeigt, wenn du die Webseite aufrufst aufrufst.
+
+Was ist jetzt also eine Subdomain?
+
+Eine Subdomain ist, wenn du vor deiner Domain und nach dem Protokoll einen weiteren Punkt setztst.
+
+BEISPIELE:
+
+> <https://subdomain.vollständigedomain.TLD> \
+> <https://mail.lsv-hessen.de> \
+> <https://subdomain.beispiel.de>
+
+Für die detailierte Anleitung für deine Umgebung wähle bitte deinen Host aus:
+
+- [Strato](#strato)
+- [netcup](#netcup)
+- [1&1 / IONOS](#ionos)
+- [Hetzner](#hetzner)
+
+### Strato
+
+1. Melde dich auf deiner [Strato Administrationsseite](https://www.strato.de/apps/CustomerService#/skl) an.
+2. Gehe auf das Paket, in dem die Domain registriert ist.
+3. Gehe "Domains" und dann auf "Domainverwaltung".
+4. Klicke bei der Domain, für die du eine Subdomain anlegen möchtest auf das Zahnrad.
+5. Gib in das Feld Subdomain anlegen den Namen für die Subdomain ein.
+6. Klicke auf anlegen
+7. Gehe zurück zur "Domainverwaltung"
+8. Falte die Liste unter der Domain aus, bei der alle Subdomains gelistet sind.
+9. Klicke auf deine Subdomain. Gehe zu "DNS".
+10. Klicke auf "verwalten" beim "A-Record".
+11. Wähle eigene IP-Adresse aus.
+12. Gib in dem Feld mit den Punkten die IP-Adresse deines Servers an. Die IP-Adresse ist jene, mit der du dich bei deinem Server verbindest.
+
+### Netcup
+
+***
+
+ToDo
+
+### Ionos
+
+***
+
+ToDo
+
+### Hetzner
+
+***
+
+ToDo
+
+## Vorbereitung auf dem Server
+
+***
+
+ToDo
+
+### Stuff
+
+***
+
+ToDo

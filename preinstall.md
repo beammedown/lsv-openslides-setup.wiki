@@ -1,19 +1,25 @@
-# Willkomen im Deutschen Teil des Wikis
+# Vor der Installation
 
-## Inhaltsverzeichnis
+## Inhaltsterzeichnis
 
-- [Vor der Installation](#vorher)
-- [Vorbereitung auf dem Server](#vorbereitung-auf-dem-server)
+- [URL konfigurieren](#url-konfigurieren)
+- [Domain vs Subdomain](#domain-vs-subdomain)
+- [Domain vorbereiten](#domain-vorbereiten)
+- [Subdomain vorbereiten](#subdomain-vorbereiten)
 
-Aufschreiben wie zu installieren ist, und was man vorher machen sollte. Dazu eine Anleitung für die unterschiedlichen Hoster + ein Script zum anzeigen der externen IPV4 u. ggf. IPV6 für A und AAA-Record
+## URL konfigurieren
 
-### Vorher
+Es gibt zwei Möglichkeiten, das Programm über eine URL aufrufbar zu machen.
+
+Dafür kannst du entweder eine Domain, oder eine Subdomain verwenden.
+
+### Domain vs Subdomain
 
 Als erstes muss eine Subdomain angelegt werden.
 
 Was ist eine Subdomain?
 
-Normalerweise, wenn man eine Webseite aufruft, tippt man in seinen Browser (Chrome, Firefox, Edge, etc.) bspw. <span style="color:pink">https://</span><span style="color:yellow">example</span><span style="color:orange">.de</span> ein. Nehmen wir das mal auseinander:
+Normalerweise, wenn man eine Webseite aufruft, tippt man in seinen Browser (Chrome, Firefox, Edge, etc.) bspw. <span style="color:pink">https://</span><span style="color:green">example</span><span style="color:orange">.de</span> ein. Nehmen wir das mal auseinander:
 
 > <span style="color:pink">https://</span>
 
@@ -23,7 +29,7 @@ Dieser Teil stellt das Protokoll für den Browser fest. Es gibt auch die Variati
 
 Das ist eine Top Level Domain (oft auch kurz als TLD). Diese TLD ist der Teil hinter dem letzten Punkt. Das ist eine Art Zuordnung, wo deine Anfrage hingesteuert werden soll. Die TLD ".de" ist eine Abkürzung für "Deutchland". Das heißt deine Anfrage wird an die deutsche Top Level Domain (Denic) administration weitergeleitet, die alle IP-Adressen allen Webseiten kennt, die mit ".de" enden.
 
-> <span style="color:yellow">example</span>
+> <span style="color:green">example</span>
 
 Das ist die Fully Qualified Domain Name (FQDN). Auf Deutsch heißt das einfach, dass das der Vollständig qualifizierter Webseitenname ist. Das zeigt also letzendlich auf deinen Server, der im Hintergrund deine Webseite anzeigt, wenn du die Webseite aufrufst aufrufst.
 
@@ -36,6 +42,12 @@ BEISPIELE:
 > <https://subdomain.vollständigedomain.TLD> \
 > <https://mail.beispiel.de> \
 > <https://subdomain.beispiel.de>
+
+### Domain vorbereiten
+
+TODO
+
+### Subdomain vorbereiten
 
 Für die detailierte Anleitung für deine Umgebung wähle bitte deinen Host aus:
 
@@ -63,28 +75,16 @@ Für die detailierte Anleitung für deine Umgebung wähle bitte deinen Host aus:
 
 ***
 
-ToDo
+TODO
 
 ### Ionos
 
 ***
 
-ToDo
+TODO
 
 ### Hetzner
 
 ***
 
-ToDo
-
-## Vorbereitung auf dem Server
-
-***
-
-ToDo
-
-### Stuff
-
-***
-
-ToDo
+TODO

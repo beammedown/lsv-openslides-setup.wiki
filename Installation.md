@@ -19,7 +19,11 @@ Hier ist ein kurzer Leitfaden, damit man möglichst versteht, welche Entscheidun
 
 ***
 
-TODO
+1. Update das System mithilfe von:
+
+```bash
+sudo apt update
+```
 
 ### Stuff
 

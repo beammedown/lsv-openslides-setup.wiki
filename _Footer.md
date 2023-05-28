@@ -1,0 +1,1 @@
+Ich übernehme **keine** Verantwortung für das, was ihr mit diesem Inhalt anstellt.

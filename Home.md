@@ -2,7 +2,7 @@
 
 ## Inhaltsverzeichnis
 
-- [Vor der Installation](/preinstall.md)
-- [Installation](/Installation.md)
-- [Fehlerbehebung](/Fehlerbehebung.md)
-- [Serverside Fehler](/server-side-fehler.md)
+- [Vor der Installation](/beammedown/lsv-openslides-setup/wiki/preinstall)
+- [Installation](/beammedown/lsv-openslides-setup/wiki//Installation)
+- [Fehlerbehebung](/beammedown/lsv-openslides-setup/wiki//Fehlerbehebung)
+- [Serverside Fehler](/beammedown/lsv-openslides-setup/wiki/server-side-fehler)
